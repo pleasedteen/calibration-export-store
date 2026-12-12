@@ -1,0 +1,17 @@
+{
+  "name": "lab-store",
+  "version": "1.0.0",
+  "description": "实验室采集网关本地持久化存储服务：原子批量写、快照隔离多键读、可续读分页归档导出、崩溃一致性",
+  "type": "module",
+  "main": "dist/server.js",
+  "scripts": {
+    "build": "tsc -p tsconfig.json",
+    "start": "npm run build && node dist/server.js",
+    "demo": "npm run build && node dist/demo.js"
+  },
+  "license": "MIT",
+  "devDependencies": {
+    "@types/node": "^22.0.0",
+    "typescript": "^5.0.0"
+  }
+}
